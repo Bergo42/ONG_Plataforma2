@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projeto Completo</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- HEADER COM LOGO -->
+  <header class="header">
+    <img src="images/logo.jpg" alt="Logo do Projeto" class="logo">
+  </header>
+
+  <!-- NAVIGAÇÃO -->
+  <button id="menu-toggle" aria-label="Abrir menu">☰</button>
+  <nav id="menu">
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li>
+        <a href="#">Projetos</a>
+        <ul class="submenu">
+          <li><a href="#">Horta</a></li>
+          <li><a href="#">Educação</a></li>
+          <li><a href="#">Outro</a></li>
+        </ul>
+      </li>
+      <li><a href="#">Sobre</a></li>
+      <li><a href="#">Contato</a></li>
+    </ul>
+  </nav>
+
+  <!-- CARDS DE PROJETOS -->
+  <section class="cards">
+    <div class="card">
+      <img src="images/horta.jpg" alt="Horta comunitária">
+      <h3>Horta Comunitária</h3>
+      <p>Projeto de incentivo à agricultura urbana.</p>
+      <button>Ver mais</button>
+    </div>
+
+    <div class="card">
+      <img src="images/educacao.jpg" alt="Educação ambiental">
+      <h3>Educação Ambiental</h3>
+      <p>Programas educativos para escolas e comunidade.</p>
+      <button>Ver mais</button>
+    </div>
+
+    <div class="card">
+      <img src="images/logo.jpg" alt="Outro projeto">
+      <h3>Outro Projeto</h3>
+      <p>Projeto em desenvolvimento.</p>
+      <button>Ver mais</button>
+    </div>
+  </section>
+
+  <!-- FORMULÁRIO -->
+  <form class="formulario">
+    <label for="nome">Nome</label>
+    <input type="text" id="nome" placeholder="Digite seu nome">
+    <span class="error">Campo obrigatório</span>
+
+    <label for="email">Email</label>
+    <input type="email" id="email" placeholder="Digite seu email">
+    <span class="error">Email inválido</span>
+
+    <button type="submit">Enviar</button>
+  </form>
+
+  <!-- FEEDBACKS -->
+  <div class="alerts">
+    <div class="alert alert-success">Sucesso! Operação concluída.</div>
+    <div class="alert alert-error">Erro! Algo deu errado.</div>
+  </div>
+
+  <div class="badges">
+    <span class="badge">Novo</span>
+    <span class="badge">Em andamento</span>
+  </div>
+
+  <!-- JS -->
+  <script src="js/script.js"></script>
+</body>
+</html>
